@@ -111,7 +111,7 @@ I hold a Ph.D. in Computer Sciences from the University of Wisconsin-Madison (20
 
 <li class="pub-item">
   <span class="pub-title">PageFlex: Flexible and Efficient User-space Delegation of Linux Paging Policies with eBPF</span>
-  <span class="pub-authors">Anil Yelam, <ins>Kan Wu</ins>*(corresponding author), Zhiyuan Guo, Rajath Shashidhara, Stanko Novakovic, Suli Yang, Wei Xu, Alex C. Snoeren, Kimberly Keeton</span>
+  <span class="pub-authors">Anil Yelam, <ins>Kan Wu</ins>, Zhiyuan Guo, Rajath Shashidhara, Stanko Novakovic, Suli Yang, Wei Xu, Alex C. Snoeren, Kimberly Keeton</span>
   <span class="pub-venue">ATC 2025</span>2025 USENIX Annual Technical Conference
   <div class="pub-links"><a class="pub-link" href="https://www.usenix.org/conference/atc25/presentation/yelam">paper</a></div>
 </li>
